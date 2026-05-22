@@ -1,3 +1,21 @@
+# Vortex VPN — Mobile/Desktop App
+
+**This is a fork of [hiddify/hiddify-app](https://github.com/hiddify/hiddify-app), licensed under [GPL v3](LICENSE.md).**
+
+Branded client for the [Vortex VPN](https://t.me/vortex_vps) service. Provides Android and Windows applications with hardcoded subscription bootstrap and Vortex-branded UI.
+
+- **Upstream project:** https://github.com/hiddify/hiddify-app
+- **Vortex VPN service:** [@vortex_vps](https://t.me/vortex_vps)
+- **License:** GPL v3 (same as upstream)
+
+All modifications relative to upstream are tracked in git history. Per GPL v3 obligations, this fork is publicly hosted and source-available. Core VPN engine (sing-box, hiddify-core) is unchanged from upstream — Vortex modifications are limited to branding, onboarding flow, and a custom activation API client.
+
+---
+
+*Original Hiddify Next README follows below:*
+
+---
+
 <div dir="ltr" align=center>
     
 [**![Lang_farsi](https://user-images.githubusercontent.com/125398461/234186932-52f1fa82-52c6-417f-8b37-08fe9250a55f.png) فارسی**](README_fa.md) / [**Русский 🇷🇺**](README_ru.md) / [**简体中文 🇨🇳**](README_cn.md) / [**日本語 🇯🇵**](README_ja.md) / [**Portugês-BR 🇧🇷**](README_br.md)
